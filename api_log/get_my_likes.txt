@@ -1,0 +1,49 @@
+Please go here and authorize: https://x.com/i/oauth2/authorize?response_type=code&client_id=V2V0MTFhMXZEZV9zMnV2azVNNEk6MTpjaQ&redirect_uri=http%3A%2F%2Flocalhost%2Fauth%2Fcallback&scope=tweet.read+users.read+like.read+offline.access&state=infilist-state&code_challenge=U-GitJxd-epr3tykjelhmDwhHzoX98a30nmS4400pis&code_challenge_method=S256
+Paste the redirected callback URL here: http://localhost/auth/callback?state=infilist-state&code=T29FZ1FZRlJVUXpQQlpvSWFRNE1xczZNdXpUX05RU2NLR3V0b1ljOGZ4RURPOjE3NjU0MjI3MDI0NzY6MTowOmFjOjE
+Retrieving liked posts...
+ApiError: HTTP 429: Too Many Requests
+    at Client.request (/home/ldd/node_modules/.pnpm/@xdevplatform+xdk@0.3.0/node_modules/@xdevplatform/xdk/dist/index.cjs:15800:15)
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async PostPaginator.fetchPage (/home/ldd/infilist/samples/javascript/users/like/get_liked_posts.js:98:25)
+    at async PostPaginator.fetchNext (/home/ldd/node_modules/.pnpm/@xdevplatform+xdk@0.3.0/node_modules/@xdevplatform/xdk/dist/index.cjs:16608:24)
+    at async /home/ldd/infilist/samples/javascript/users/like/get_liked_posts.js:114:5 {
+  status: 429,
+  statusText: 'Too Many Requests',
+  headers: Headers {
+    date: 'Thu, 11 Dec 2025 03:11:55 GMT',
+    'content-type': 'application/json; charset=utf-8',
+    'content-length': '197',
+    connection: 'keep-alive',
+    perf: '7402827104',
+    server: 'cloudflare envoy',
+    'set-cookie': 'guest_id=v1%3A176542271550125422; Max-Age=34214400; Expires=Mon, 11 Jan 2027 03:11:55 GMT; Path=/; Domain=.x.com; Secure; SameSite=None, __cf_bm=3zlZcCCm16E2.QE3aAUWVTyZHuYa9yTwaoawc.v121I-1765422715.4790897-1.0.1.1-IQ4l4hIRnMWYhyd9U.zSJKA3KlgxYcpnQQBA9z.BgpwyCSYwaYGcfvOYZ7.VlTNkKKRbN4vc5efKDomfV75dRPAMpvQYR7HCbJrR1lEbelPGLvjX9n5.JKiraMmEfTHZ; HttpOnly; Secure; Path=/; Domain=x.com; Expires=Thu, 11 Dec 2025 03:41:55 GMT',
+    'api-version': '2.154',
+    'cache-control': 'no-cache, no-store, max-age=0',
+    'x-access-level': 'read',
+    'x-frame-options': 'SAMEORIGIN',
+    'content-encoding': 'gzip',
+    'x-transaction-id': '2ce246eb0e420ac3',
+    'x-xss-protection': '0',
+    'x-rate-limit-limit': '40000',
+    'x-rate-limit-reset': '1765423615',
+    'content-disposition': 'attachment; filename=json.json',
+    'x-content-type-options': 'nosniff',
+    'x-rate-limit-remaining': '39999',
+    'x-response-time': '24',
+    'origin-cf-ray': '9ac1cc23b869e5f8-IAD',
+    'strict-transport-security': 'max-age=631138519; includeSubdomains',
+    'x-served-by': 't4_a',
+    'cf-cache-status': 'DYNAMIC',
+    vary: 'accept-encoding',
+    'cf-ray': '9ac1cc23b869e5f8-IAD'
+  },
+  data: {
+    account_id: 1998647235089735700,
+    product_name: 'standard-basic',
+    title: 'UsageCapExceeded',
+    period: 'Monthly',
+    scope: 'Product',
+    detail: 'Usage cap exceeded: Monthly product cap',
+    type: 'https://api.twitter.com/2/problems/usage-capped'
+  }
+}
